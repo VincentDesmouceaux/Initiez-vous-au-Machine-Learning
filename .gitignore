@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 .env
 .idea/
+.paris_arbres_cleaned.csv
